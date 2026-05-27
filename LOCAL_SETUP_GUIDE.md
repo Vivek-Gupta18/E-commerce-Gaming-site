@@ -14,7 +14,7 @@ Since you have already pushed this code to your GitHub repository, this is the e
 2. Open a terminal (Command Prompt, PowerShell, or Git Bash).
 3. Clone your repository by running:
    ```bash
-   git clone https://github.com/Sri9081/E-commerce-Gaming-site.git
+   git clone https://github.com/Vivek-Gupta18/E-commerce-Gaming-site.git
    ```
 4. Enter the project folder:
    ```bash

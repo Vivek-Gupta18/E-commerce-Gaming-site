@@ -31,7 +31,7 @@ git commit -m "Complete Project: Nexus Gaming E-commerce"
 echo [INFO] Configuring remote...
 :: Remove origin if it exists to avoid errors on re-run
 git remote remove origin >nul 2>&1
-git remote add origin https://github.com/Sri9081/E-commerce-Gaming-site.git
+git remote add origin https://github.com/Vivek-Gupta18/E-commerce-Gaming-site.git
 
 :: 4. Push
 echo [INFO] Pushing to GitHub (main)...

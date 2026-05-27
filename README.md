@@ -117,7 +117,7 @@ This project is optimized to run smoothly on **Vercel** with fully-configured SP
 ## 📌 Displaying This on Your Profile
 
 To launch this project directly onto your main **GitHub Profile** so recruiters and visitors see it first:
-1. Go to your **GitHub Profile Page** (`https://github.com/Sri9081`).
+1. Go to your **GitHub Profile Page** (`https://github.com/Vivek-Gupta18`).
 2. Under the **Popular repositories** or **Pinned** section, click **"Customize your pins"**.
 3. Select `E-commerce-Gaming-site` and save.
 4. Add the Vercel deployed link in the **"About"** section of this repository so people can test it with one click!
